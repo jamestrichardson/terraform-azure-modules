@@ -6,6 +6,7 @@ This directory contains additional documentation for the Terraform modules in th
 
 | Document | Description |
 |----------|-------------|
+| `development/` | Local development workflow, standards, working agreement, branching, PR, and branch protection guidance |
 | `module-naming.md` | Naming convention for modules and examples |
 | `repository-architecture.md` | Repository layout, module lifecycle, and discoverability rules |
 
