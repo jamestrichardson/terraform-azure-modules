@@ -76,3 +76,7 @@ The following hooks are configured in [`.pre-commit-config.yaml`](./.pre-commit-
 
 4. Add a corresponding example under `examples/<module-name>/`.
 5. Update `modules/README.md` to list the new module.
+
+## Development Standards
+
+See [`docs/development/`](./docs/development/) for the local development workflow, proposed working agreement, branching strategy, pull request etiquette, branch protection recommendations, and engineering standards.

@@ -79,7 +79,7 @@ See [`examples/`](./examples/) for complete, runnable examples.
 
 ## Documentation
 
-See [`docs/`](./docs/) for architecture and naming guidance.
+See [`docs/`](./docs/) for architecture, naming guidance, and development standards.
 
 ## Contributing
 
